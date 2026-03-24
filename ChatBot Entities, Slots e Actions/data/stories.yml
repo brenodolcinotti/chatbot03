@@ -1,0 +1,30 @@
+version: "3.1"
+
+stories:
+
+- story: caminho feliz
+  steps:
+  - intent: saudar
+  - action: utter_saudar
+  - intent: humor_otimo
+  - action: utter_feliz
+
+- story: caminho infeliz
+  steps:
+  - intent: saudar
+  - action: utter_saudar
+  - intent: humor_infeliz
+  - action: utter_animo_total
+  - action: utter_aquilo_ajudou_voce
+  - intent: afirmar
+  - action: utter_feliz
+
+- story: caminho triste 2
+  steps:
+  - intent: saudar
+  - action: utter_saudar
+  - intent: humor_infeliz
+  - action: utter_animo_total
+  - action: utter_aquilo_ajudou_voce
+  - intent: negar
+  - action: utter_adeus

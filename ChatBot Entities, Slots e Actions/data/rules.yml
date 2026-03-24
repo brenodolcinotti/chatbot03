@@ -1,0 +1,13 @@
+version: "3.1"
+
+rules:
+
+- rule: Say goodbye anytime the user says goodbye
+  steps:
+  - intent: adeus
+  - action: utter_adeus
+
+- rule: Diz 'Eu sou um chatbot toda vez que me perguntam o que sou
+  steps:
+  - intent: desafio_de_bot
+  - action: utter_eusouumchatbot

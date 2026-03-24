@@ -1,0 +1,34 @@
+version: "3.1"
+
+intents:
+  - saudar
+  - adeus
+  - afirmar
+  - negar
+  - humor_otimo
+  - humor_infeliz
+  - desafio_de_bot
+
+responses:
+  utter_saudar:
+  - text: "E aí! Como você está?"
+
+  utter_animo_total:
+  - text: "Aqui está algo para animá-lo!:"
+    image: "https://i.imgur.com/nGF1K8f.jpg"
+
+  utter_aquilo_ajudou_voce:
+  - text: "Aquilo ajudou você?"
+
+  utter_feliz:
+  - text: "Que Bom! Siga em Frente!"
+
+  utter_adeus:
+  - text: "Adeus!"
+
+  utter_eusouumchatbot:
+  - text: "Eu sou um chatbot feito em Rasa."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

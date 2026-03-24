@@ -1,0 +1,91 @@
+version: "3.1"
+
+nlu:
+- intent: saudar
+  examples: |
+    - Oi
+    - Olá
+    - salve
+    - hello there
+    - bom dia
+    - boa tarde
+    - boa noite
+    - noite
+    - blz?
+    - e ai cara
+    - baó?
+    - e ai mano
+    - blz bro?
+
+- intent: adeus
+  examples: |
+    - tchau
+    - adeus
+    - até
+    - te vejo mais tarde
+    - tenha um bom dia
+    - até!
+    - vai com Deus!
+    - te vejo por ai
+    - tchau tchau
+    - Vlw
+
+- intent: afirmar
+  examples: |
+    - sim
+    - isso
+    - concordo
+    - claro
+    - é isso ai
+    - perfeito
+
+- intent: negar
+  examples: |
+    - não
+    - negativo
+    - nunca
+    - nem pensar
+    - não gostei
+    - de jeito nenhum
+    - de forma nenhuma
+
+- intent: humor_otimo
+  examples: |
+    - perfeito!
+    - legal
+    - incrivel
+    - fantástico
+    - maravilhoso
+    - Eu estou muito bem
+    - Tô ótimo
+    - Tô incrível
+    - super stoked
+    - bão demais
+    - tudo nos trinques
+    - se melhorar estraga
+    - perfeito
+
+- intent: humor_infeliz
+  examples: |
+    - dia horrível
+    - Tô maus
+    - Não estou muito bem
+    - Estou desapontado
+    - Tô de bode
+    - tô muito triste
+    - triste
+    - muito triste
+    - infeliz
+    - nada bem
+    - não muito bem
+    - extremamente triste
+    - triste demais
+    - acabado
+
+- intent: desafio_de_bot
+  examples: |
+    - você é um robô?
+    - você é um humano?
+    - eu estou falando com um robô?
+    - eu estou falando com uma pessoa?
+
